@@ -1,5 +1,5 @@
 ### LFG
-The LFG, or Looking-for-group system enables you to create a clean and organized list of participants for content. Once created, your LFG will look something like this:
+The LFG, or Looking-for-group system enables you to create a clean and organized list of participants for content. Once created, your LFG will look something like this:  
 ![](https://cdn.discordapp.com/attachments/208738912045236236/778057838878392330/DiscordCanary_7om92Aq0LI.png)
 
 ### Usage
