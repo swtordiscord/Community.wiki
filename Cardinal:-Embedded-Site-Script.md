@@ -1,5 +1,6 @@
 This page is for those using the Cardinal Embedded Site Script.
 
+## Daily CM Sale
 Add the following to your page html:
 ```html
 <div id="cardinal-body"></div>
@@ -19,7 +20,7 @@ img.cardinal-image {
 }
 ```
 
-**Daily Group Finder Operation**  
+## Daily Group Finder Operation
 Add the following to your page html:
 ```html
 <div id="swtor-gf-body"></div>
