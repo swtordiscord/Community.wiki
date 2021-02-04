@@ -1,4 +1,4 @@
-### LFG
+## Group Organization 
 The LFG, or Looking-for-group system enables you to create a clean and organized list of participants for content. Once created, your LFG will look something like this:  
 ![](https://cdn.discordapp.com/attachments/208738912045236236/778057838878392330/DiscordCanary_7om92Aq0LI.png)
 
@@ -37,7 +37,7 @@ Finally, an example of a 15 DPS, 2 Healer and 3 Tank fight with the DK World Bos
 !lfg 3,2,15 10m DK WB on SF
 ```
 
-### Matchmaking 
+## Matchmaking 
 
 Matchmaking was introduced in version 3.5.5 and enables quick-matching of players 1:1. 
 
