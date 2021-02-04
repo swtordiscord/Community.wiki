@@ -36,3 +36,29 @@ Finally, an example of a 15 DPS, 2 Healer and 3 Tank fight with the DK World Bos
 ```
 !lfg 3,2,15 10m DK WB on SF
 ```
+
+### Matchmaking 
+
+Matchmaking was introduced in version 3.5.5 and enables quick-matching of players 1:1. 
+
+The command is as follows:
+```
+!lfg match [server abbv.] [content type]
+```
+
+As an example, to enter the Star Forge matchmaking queue for heroics, you would use:
+```
+!lfg match sf heroics
+```
+The servers use the following abbreviations:   
+sf - Star Forge  
+ss - Satele Shan  
+th - Tulak Hord  
+dm - Darth Malgus  
+lv - The Leviathan  
+
+The following content types are available:  
+heroics - heroics  
+fps - flashpoints
+
+**Please note that the matchmaking system is not intended for endgame content where party composition matters. For that, please use the default LFG system.**
