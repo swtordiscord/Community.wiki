@@ -1,1 +1,1 @@
-RE-88 is developed by [Teddy ♥](https://twitter.com/TeddyPlaysStuff). [Support RE-88](https://www.patreon.com/teddyswtor)
+RE-88 is developed by [Teddy ♥](https://twitter.com/TeddyPlaysStuff). You may [support RE-88](https://www.patreon.com/teddyswtor) and other community projects.
